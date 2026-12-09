@@ -1,106 +1,176 @@
 <!doctype html><html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guesthouse Bashkimi — Dobërdol | Rezervoni direkt</title>
 <meta name="description" content="Guesthouse Bashkimi në Dobërdol, në shtegun Peaks of the Balkans. Kabina druri, ushqim shtëpie dhe rezervim direkt në WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:#1d241c;background:#f6f1e7;line-height:1.6}
+:root{--ink:#141a14;--pine:#1c2a1e;--cream:#f4eee1;--sand:#e7dcc3;--gold:#c8a24e;--gold2:#e8cf93;--mut:#5a6353}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
 img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
-.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;color:#fff;background:linear-gradient(#0009,#0000)}
-.brand{font-family:Fraunces,serif;font-size:21px;font-weight:650;letter-spacing:.02em}.brand small{display:block;font-family:Inter;font-size:10px;letter-spacing:.28em;text-transform:uppercase;opacity:.85}
-.nav{display:none;gap:26px;font-size:14px;font-weight:600}.btn{display:inline-flex;align-items:center;gap:8px;background:#1f7a3d;color:#fff;font-weight:700;padding:13px 22px;border-radius:999px;border:0;cursor:pointer;font-size:15px}
-.btn.gold{background:#c9a24b;color:#1d241c}.btn.small{padding:10px 18px}
-.hero{min-height:100svh;position:relative;color:#fff;display:flex;align-items:flex-end}
-.hero .bg{position:absolute;inset:0}.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006,#0001 40%,#10160fd9)}
-.hero-in{position:relative;z-index:2;width:100%;max-width:1180px;margin:auto;padding:110px 20px 34px}
-.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:11px;font-weight:700;color:#e8cf93}
-h1{font-family:Fraunces,serif;font-weight:650;font-size:clamp(44px,11vw,96px);line-height:.98;margin:14px 0}h1 em{color:#e8cf93}
-.hero p{max-width:560px;font-size:17px;color:#f2ecdd}
-.book{margin-top:26px;background:#fff;color:#1d241c;border-radius:18px;padding:14px;display:grid;gap:10px;box-shadow:0 24px 60px #0006}
-.book label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#6b7263;display:block}
-.book input,.book select{width:100%;border:1px solid #ddd5c2;border-radius:10px;padding:12px;font:inherit;background:#fbf8f1}
-.book .btn{justify-content:center;width:100%;font-size:16px;padding:15px}
-section{max-width:1180px;margin:auto;padding:72px 20px}
-h2{font-family:Fraunces,serif;font-size:clamp(32px,7vw,54px);line-height:1.05;font-weight:650;margin:10px 0 16px}
-.lead{max-width:640px;color:#4c5548;font-size:17px}
-.split{display:grid;gap:28px;align-items:center}.ph{border-radius:22px;overflow:hidden;aspect-ratio:4/3}
-.cards{display:grid;gap:18px;margin-top:34px}.card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e7ddc8}
-.card .ph{aspect-ratio:16/10;border-radius:0}.card div{padding:22px}.card h3{font-family:Fraunces,serif;font-size:24px;margin-bottom:8px}
-.card p{color:#4c5548}.ask{margin-top:14px;font-weight:700;color:#1f7a3d}
-.dark{background:#17211a;color:#f2ecdd;max-width:none}.dark .wrap{max-width:1180px;margin:auto}.dark .lead{color:#c9cfc0}
-.steps{display:grid;gap:16px;margin-top:34px}.step{border-top:1px solid #ffffff2e;padding-top:18px}.step b{color:#e8cf93;font-family:Fraunces,serif;font-size:20px}
-.info{display:grid;gap:14px;margin-top:30px}.info div{background:#fff;border:1px solid #e7ddc8;border-radius:16px;padding:20px}.info h3{margin-bottom:6px}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gal .ph{aspect-ratio:1}
-.cta{text-align:center}.cta .btn{margin-top:22px;font-size:17px;padding:16px 30px}
-footer{background:#10160f;color:#c9cfc0;padding:44px 20px;text-align:center;font-size:14px}
-.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:20}.sticky .btn{width:100%;justify-content:center;box-shadow:0 16px 40px #0007;padding:16px}
-.concept{display:inline-block;margin-top:16px;border:1px solid #ffffff55;border-radius:999px;padding:5px 14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
-@media(min-width:820px){.nav{display:flex}.book{grid-template-columns:1fr 1fr 1fr auto;align-items:end}.book .btn{width:auto}.split{grid-template-columns:1.05fr .95fr}.cards{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.info{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.sticky{display:none}section{padding:96px 20px}}
+.serif{font-family:Fraunces,serif}.kick{letter-spacing:.34em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1f7a3d;color:#fff;font-weight:700;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;font-size:15px;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0004}.btn.gold{background:var(--gold);color:var(--ink)}.btn.ghost{background:transparent;border:1px solid #ffffff88;color:#fff}
+.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:18px 34px;color:#fff;background:linear-gradient(#0d120cd9,#0d120c00)}
+.brand{font-family:Fraunces,serif;font-size:24px;font-weight:600;white-space:nowrap}.top .btn{white-space:nowrap}.brand small{display:block;font-family:Inter;font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2)}
+.nav{display:none;gap:34px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}.nav a:hover{color:var(--gold2)}
+.hero{min-height:100svh;position:relative;color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0}.hero .bg img{transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d120c80,#0d120c33 38%,#0d120cf2 94%)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1280px;margin:auto;padding:150px 34px 0}
+.hero h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(52px,9.5vw,128px);line-height:.94;letter-spacing:-.01em;margin:18px 0 20px}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero .sub{max-width:600px;font-size:18px;color:#f0e9d8}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.book{margin:44px -34px 0;background:#fdfaf2;color:var(--ink);padding:20px 34px;display:grid;gap:14px;box-shadow:0 -18px 60px #0006}
+.book label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--mut);display:block;margin-bottom:6px}
+.book input,.book select{width:100%;border:1px solid #ddd2b8;border-radius:12px;padding:13px 14px;font:inherit;background:#fff}
+.book .btn{width:100%;font-size:16px;padding:16px}
+.stats{background:var(--pine);color:var(--cream)}.stats .wrap{max-width:1280px;margin:auto;padding:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.stat b{font-family:Fraunces,serif;font-size:clamp(30px,4vw,46px);font-weight:600;color:var(--gold2);display:block;line-height:1}
+.stat span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9cfc0}
+section{max-width:1280px;margin:auto;padding:96px 34px}
+h2{font-family:Fraunces,serif;font-size:clamp(38px,5.6vw,68px);line-height:1.02;font-weight:600;margin:14px 0 18px}
+h2 em{color:#8a6d2f;font-style:italic}.lead{max-width:620px;color:#454f40;font-size:17px}
+.welcome{display:grid;gap:44px;align-items:center}
+.welcome .ph{border-radius:4px;overflow:hidden;aspect-ratio:4/5}
+.welcome .ph2{border-radius:4px;overflow:hidden;aspect-ratio:4/3;margin-top:-70px;margin-left:18%;border:10px solid var(--cream)}
+.sig{font-family:Fraunces,serif;font-style:italic;font-size:22px;margin-top:26px;color:var(--pine)}
+.room{display:grid;gap:0;margin-top:56px;background:#fff;border:1px solid #e2d7bd}
+.room .ph{min-height:320px}.room .tx{padding:44px}
+.room h3{font-family:Fraunces,serif;font-size:34px;font-weight:600;margin:8px 0 12px}.room p{color:#454f40}
+.room ul{list-style:none;margin:20px 0;display:grid;gap:8px;color:#454f40}.room li:before{content:"— ";color:var(--gold);font-weight:700}
+.ask{font-weight:700;color:#1f7a3d}
+.dark{background:var(--pine);color:var(--cream);max-width:none}.dark .wrap{max-width:1280px;margin:auto}
+.dark h2 em{color:var(--gold2)}.dark .lead{color:#c9cfc0}
+.food{display:grid;gap:44px;align-items:center}.food .ph{border-radius:4px;overflow:hidden;aspect-ratio:4/3}
+.menu{margin-top:30px;border-top:1px solid #ffffff2e}
+.menu div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid #ffffff2e}
+.menu b{font-family:Fraunces,serif;font-size:20px;font-weight:600}.menu span{color:#c9cfc0;text-align:right}
+.steps{display:grid;gap:0;margin-top:48px}
+.step{display:grid;gap:8px;padding:30px 0;border-top:1px solid #d8cbab}
+.step .no{font-family:Fraunces,serif;font-style:italic;color:var(--gold);font-size:20px}
+.step b{font-family:Fraunces,serif;font-size:28px;font-weight:600}.step p{color:#454f40;max-width:560px}
+.info{display:grid;gap:18px;margin-top:40px}.info div{background:#fff;border:1px solid #e2d7bd;padding:28px}
+.info h3{font-family:Fraunces,serif;font-size:22px;margin-bottom:8px}.info p{color:#454f40}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
+.gal .ph{overflow:hidden;border-radius:4px;aspect-ratio:4/3}.gal .ph:first-child{grid-column:span 2;aspect-ratio:16/8}
+.cta{position:relative;color:#fff;max-width:none;padding:0;overflow:hidden}
+.cta .bg{position:absolute;inset:0}.cta .bg:after{content:"";position:absolute;inset:0;background:#0d120cb3}
+.cta .in{position:relative;z-index:2;max-width:900px;margin:auto;padding:120px 34px;text-align:center}
+.cta .lead{margin:auto;color:#f0e9d8}.cta .btn{margin-top:32px;font-size:17px;padding:18px 36px}
+footer{background:#0d120c;color:#c9cfc0;padding:52px 34px;text-align:center;font-size:14px}
+footer .brand{color:#fff;margin-bottom:10px}
+.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:30}.sticky .btn{width:100%;box-shadow:0 16px 40px #0008;padding:17px}
+.concept{display:inline-block;margin-top:20px;border:1px solid #ffffff55;border-radius:999px;padding:6px 16px;font-size:10px;letter-spacing:.24em;text-transform:uppercase}
+@media(min-width:900px){
+.nav{display:flex}.book{grid-template-columns:1fr 1fr 1fr auto;align-items:end;border-radius:18px 18px 0 0;margin:52px 0 0}
+.book .btn{width:auto}.stats .wrap{grid-template-columns:repeat(4,1fr)}
+.welcome{grid-template-columns:1fr 1fr}.room{grid-template-columns:1.15fr .85fr}.room.rev{grid-template-columns:.85fr 1.15fr}.room.rev .ph{order:2}
+.food{grid-template-columns:1fr 1fr}.step{grid-template-columns:90px 1fr 1fr;align-items:baseline}
+.info{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.gal .ph:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.sticky{display:none}section{padding:120px 34px}}
+@media(max-width:899px){.top{padding:16px 20px}.brand{font-size:19px}.hero-in{padding:130px 20px 0}.book{margin:40px -20px 0;padding:18px 20px}section{padding:72px 20px}.room .tx{padding:30px 24px}.stats .wrap{padding:28px 20px}}
 </style></head><body>
 <header class="top"><a class="brand" href="#">Guesthouse Bashkimi<small>Dobërdol · Shqipëri</small></a>
 <nav class="nav"><a href="#dhomat">Dhomat</a><a href="#ushqimi">Ushqimi</a><a href="#shtegu">Shtegu</a><a href="#kontakt">Kontakt</a></nav>
-<a class="btn small" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Rezervo në WhatsApp</a></header>
+<a class="btn gold" style="padding:12px 22px" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Book Direct</a></header>
 
-<div class="hero"><div class="bg"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1800&q=80" alt="Male alpine në Dobërdol"></div>
-<div class="hero-in"><p class="kicker">Dobërdol · Peaks of the Balkans</p>
-<h1>Ku malet ju presin.<br><em>Rezervoni direkt.</em></h1>
-<p>Në zemër të Alpeve Shqiptare, në shtegun e Peaks of the Balkans — kabina druri, ushqim shtëpie dhe qetësia e një vendbanimi veror baritor. Pa ndërmjetës: na shkruani direkt.</p>
+<div class="hero"><div class="bg"><img src="assets/img6.jpg" alt="Male alpine në Dobërdol"></div>
+<div class="hero-in"><p class="kick">Dobërdol · Peaks of the Balkans · 1.750 m</p>
+<h1>Ku malet<br>ju presin.<br><em>Rezervoni direkt.</em></h1>
+<p class="sub">Në zemër të Alpeve Shqiptare — kabina druri, ushqim shtëpie dhe qetësia e një vendbanimi veror baritor. Pa ndërmjetës, pa komisione: na shkruani direkt.</p>
+<div class="hero-cta"><a class="btn" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Rezervo në WhatsApp</a><a class="btn ghost" href="#dhomat">Shiko dhomat</a></div>
 <form class="book" id="bookForm">
 <div><label for="d1">Hyrja</label><input type="date" id="d1" required></div>
 <div><label for="d2">Dalja</label><input type="date" id="d2" required></div>
 <div><label for="g">Mysafirë</label><select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div>
 <button class="btn" type="submit">Rezervo direkt →</button></form>
-<span class="concept">Koncept · ObsidianHQ</span></div></div>
+</div></div>
 
-<section class="split"><div><p class="kicker" style="color:#8a6d2f">Mirë se vini</p>
-<h2>Një natë në Dobërdol,<br>siç e mbajnë mend udhëtarët.</h2>
+<div class="stats"><div class="wrap">
+<div class="stat"><b>1.750 m</b><span>Lartësia e luginës</span></div>
+<div class="stat"><b>3 shtete</b><span>Shqipëri · Kosovë · Mali i Zi</span></div>
+<div class="stat"><b>Çerem →</b><span>Etapa e shtegut</span></div>
+<div class="stat"><b>Direkt</b><span>Pa ndërmjetës</span></div>
+</div></div>
+
+<section class="welcome"><div><p class="kick">Mirë se vini</p>
+<h2>Një natë në Dobërdol,<br><em>siç e mbajnë mend udhëtarët.</em></h2>
 <p class="lead">Dobërdoli është një luginë e gjerë alpine, rreth 1.750 metra mbi det, pranë pikës ku takohen Shqipëria, Kosova dhe Mali i Zi. Familjet baritore jetojnë këtu vetëm në verë — dhe Guesthouse Bashkimi ju pret me kabina të vogla druri, batanije të trasha për netët e ftohta dhe një tryezë të ngrohtë në mbrëmje.</p>
-<p class="lead" style="margin-top:14px">Këtu nuk ka nxitim. Ka male, ajër të pastër dhe yje që shihen nga shtrati.</p></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=80" alt="Kabina druri në male"></div></section>
+<p class="lead" style="margin-top:16px">Këtu nuk ka nxitim. Ka male, ajër të pastër dhe yje që shihen nga shtrati.</p>
+<p class="sig">— Familja Bashkimi, Dobërdol</p></div>
+<div><div class="ph"><img src="assets/img9.jpg" alt="Kabina druri në male"></div>
+<div class="ph2"><img src="assets/img2.jpg" alt="Male alpine"></div></div></section>
 
-<section id="dhomat"><p class="kicker" style="color:#8a6d2f">Qëndrimi</p><h2>Dhomat dhe kabinat</h2>
+<section id="dhomat"><p class="kick">Qëndrimi</p><h2>Dhomat dhe <em>kabinat</em></h2>
 <p class="lead">Qëndrim i thjeshtë dhe i pastër, siç i ka hije malit. Për disponueshmëri dhe çmim, na shkruani në WhatsApp — ju përgjigjemi direkt.</p>
-<div class="cards">
-<article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=900&q=80" alt="Kabinë druri"></div><div><h3>Kabina druri</h3><p>Kabina të vogla private me pamje nga lugina dhe malet përreth. Batanije të trasha për netët alpine.</p><p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
-<article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80" alt="Kamping nën yje"></div><div><h3>Kamping</h3><p>Hapësirë për tenda në livadhin e shtëpisë, me akses në dushe të ngrohta dhe hapësirat e përbashkëta.</p><p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
-<article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Pyll alpin"></div><div><h3>Grupet e shtegut</h3><p>Stacion i njohur i etapës Çerem – Dobërdol. Rezervoni herët për korrik dhe gusht, kur shtretërit mbushen shpejt.</p><p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
+
+<article class="room"><div class="ph"><img src="assets/img11.jpg" alt="Kabinë druri"></div>
+<div class="tx"><p class="kick">01 · Kabina</p><h3>Kabina druri</h3>
+<p>Kabina të vogla private me pamje nga lugina dhe malet përreth. Zgjohuni me dritën e parë mbi kullota.</p>
+<ul><li>Pamje nga lugina alpine</li><li>Batanije të trasha për netët e ftohta</li><li>Qetësi absolute, larg çdo rruge</li></ul>
+<p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
+
+<article class="room rev"><div class="ph"><img src="assets/img7.jpg" alt="Kamping nën yje"></div>
+<div class="tx"><p class="kick">02 · Kamping</p><h3>Kamping nën yje</h3>
+<p>Hapësirë për tenda në livadhin e shtëpisë, me akses në dushe të ngrohta dhe hapësirat e përbashkëta.</p>
+<ul><li>Livadhi i shtëpisë, pranë kabinave</li><li>Dushe të ngrohta</li><li>Darka dhe mëngjesi me porosi</li></ul>
+<p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
+
+<article class="room"><div class="ph"><img src="assets/img12.jpg" alt="Udhëtarë në shteg"></div>
+<div class="tx"><p class="kick">03 · Grupet</p><h3>Grupet e shtegut</h3>
+<p>Stacion i njohur i etapës Çerem – Dobërdol. Rezervoni herët për korrik dhe gusht, kur shtretërit mbushen shpejt.</p>
+<ul><li>Etapa Çerem – Dobërdol</li><li>Hapësirë e ngrohur për mbrëmjen</li><li>Drekë për rrugën e nesërme</li></ul>
+<p class="ask">Çmimi — pyesni në WhatsApp</p></div></article>
+</section>
+
+<section class="dark" id="ushqimi"><div class="wrap food">
+<div><p class="kick">Tryeza</p><h2>Ushqim shtëpie,<br><em>pas një dite shtegu.</em></h2>
+<p class="lead">Darkë e gatuar në shtëpi dhe mëngjes para nisjes. Hapësira e përbashkët e ngrohur është vendi ku udhëtarët ndajnë historitë e ditës.</p>
+<div class="menu">
+<div><b>Darka</b><span>Supë, bukë e freskët, djathë i vendit</span></div>
+<div><b>Mëngjesi</b><span>Para nisjes në shteg</span></div>
+<div><b>Dreka për rrugë</b><span>Për ditën e gjatë drejt Milishevcit</span></div>
+</div></div>
+<div class="ph"><img src="assets/img8.jpg" alt="Ushqim shtëpie"></div>
 </div></section>
 
-<section id="ushqimi" class="split"><div class="ph"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Ushqim shtëpie"></div>
-<div><p class="kicker" style="color:#8a6d2f">Tryeza</p><h2>Ushqim shtëpie,<br>pas një dite shtegu.</h2>
-<p class="lead">Darkë e gatuar në shtëpi dhe mëngjes para nisjes — supë, bukë e freskët, djathë i vendit dhe perime të stinës. Për ditën e gjatë drejt Milishevcit, kërkoni edhe drekën për rrugë.</p>
-<p class="lead" style="margin-top:14px">Hapësira e përbashkët e ngrohur është vendi ku udhëtarët ndajnë historitë e ditës.</p></div></section>
-
-<section class="dark" id="shtegu"><div class="wrap"><p class="kicker">Shtegu</p><h2>Peaks of the Balkans kalon këtu.</h2>
+<section id="shtegu"><p class="kick">Shtegu</p><h2>Peaks of the Balkans<br><em>kalon këtu.</em></h2>
 <p class="lead">Dobërdoli është ndalesa më e largët dhe më e paharrueshme e shtegut. Nga këtu vazhdoni drejt Milishevcit në Kosovë, ose ngjitni majën e Gjeravicës.</p>
 <div class="steps">
-<div class="step"><b>Çerem → Dobërdol</b><p>Etapa që ju sjell në luginën tonë, përmes kullotave verore.</p></div>
-<div class="step"><b>Dobërdol → Milishevc</b><p>Dita e gjatë drejt Kosovës — nisuni herët, me drekën në çantë.</p></div>
-<div class="step"><b>Maja e Gjeravicës</b><p>Ngjitja anësore më e dashur nga Dobërdoli, për ata që kanë një ditë më shumë.</p></div>
-</div></div></section>
+<div class="step"><span class="no">Etapa I</span><b>Çerem → Dobërdol</b><p>Etapa që ju sjell në luginën tonë, përmes kullotave verore dhe pyjeve alpine.</p></div>
+<div class="step"><span class="no">Etapa II</span><b>Dobërdol → Milishevc</b><p>Dita e gjatë drejt Kosovës — nisuni herët, me drekën në çantë.</p></div>
+<div class="step"><span class="no">Anësore</span><b>Maja e Gjeravicës</b><p>Ngjitja anësore më e dashur nga Dobërdoli, për ata që kanë një ditë më shumë.</p></div>
+</div></section>
 
-<section><p class="kicker" style="color:#8a6d2f">Para se të vini</p><h2>Informacion praktik</h2>
+<section style="padding-top:0"><p class="kick">Para se të vini</p><h2>Informacion <em>praktik</em></h2>
 <div class="info">
 <div><h3>Sezoni</h3><p>Dobërdoli jeton në verë. Rezervoni paraprakisht, sidomos për korrik dhe gusht.</p></div>
 <div><h3>Rryma dhe sinjali</h3><p>Rryma dhe Wi-Fi janë të kufizuara, kryesisht në mbrëmje. Shkarkoni hartat para se të arrini.</p></div>
 <div><h3>Pagesa</h3><p>Mbani para në dorë me vete — në male pagesat me kartë nuk janë të mundura. Detajet i konfirmojmë në WhatsApp.</p></div>
 </div></section>
 
-<section><p class="kicker" style="color:#8a6d2f">Galeria</p><h2>Dobërdoli në fotografi</h2>
-<div class="gal" style="margin-top:28px">
-<div class="ph"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Male"></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80" alt="Udhëtarë në shteg"></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Mjegull mbi male"></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="Pyll"></div>
+<section style="padding-top:0"><p class="kick">Galeria</p><h2>Dobërdoli <em>në fotografi</em></h2>
+<div class="gal">
+<div class="ph"><img src="assets/img4.jpg" alt="Mjegull mbi male"></div>
+<div class="ph"><img src="assets/img0.jpg" alt="Pyll alpin"></div>
+<div class="ph"><img src="assets/img1.jpg" alt="Pyll"></div>
+<div class="ph"><img src="assets/img10.jpg" alt="Maja alpine"></div>
+<div class="ph"><img src="assets/img3.jpg" alt="Male"></div>
 </div></section>
 
-<section class="cta" id="kontakt"><p class="kicker" style="color:#8a6d2f">Rezervimi</p>
-<h2>Shtrati juaj në Dobërdol<br>ju pret.</h2>
-<p class="lead" style="margin:auto">Na shkruani në WhatsApp me datat dhe numrin e mysafirëve — ju konfirmojmë direkt, pa ndërmjetës dhe pa komisione.</p>
-<a class="btn" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Shkruaj në WhatsApp · +355 67 715 1406</a></section>
+<section class="cta" id="kontakt"><div class="bg"><img src="assets/img5.jpg" alt="Kabina në muzg"></div>
+<div class="in"><p class="kick">Rezervimi direkt</p>
+<h2>Shtrati juaj në Dobërdol<br><em style="color:var(--gold2)">ju pret.</em></h2>
+<p class="lead">Na shkruani në WhatsApp me datat dhe numrin e mysafirëve — ju konfirmojmë direkt, pa ndërmjetës dhe pa komisione.</p>
+<a class="btn" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Shkruaj në WhatsApp · +355 67 715 1406</a>
+<br><span class="concept">Koncept · ObsidianHQ</span></div></section>
 
-<footer><p><b>Guesthouse Bashkimi</b> · Dobërdol, Shqipëri · Peaks of the Balkans</p>
-<p style="margin-top:8px">Koncept faqeje nga ObsidianHQ — fotografitë dhe tekstet zëvendësohen me materialin tuaj real.</p></footer>
-<div class="sticky"><a class="btn" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Rezervo direkt në WhatsApp</a></div>
+<footer><p class="brand">Guesthouse Bashkimi</p>
+<p>Dobërdol, Shqipëri · Peaks of the Balkans · WhatsApp +355 67 715 1406</p>
+<p style="margin-top:10px">Koncept faqeje nga ObsidianHQ — fotografitë dhe tekstet zëvendësohen me materialin tuaj real.</p></footer>
+<div class="sticky"><a class="btn" href="https://wa.me/355677151406?text=P%C3%ABrsh%C3%ABndetje%20Bashkim%2C%20dua%20t%C3%AB%20rezervoj%20nj%C3%AB%20nat%C3%AB%20n%C3%AB%20Guesthouse%20Bashkimi.">Book Direct · WhatsApp</a></div>
 <script>
 document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();
 var d1=document.getElementById('d1').value,d2=document.getElementById('d2').value,g=document.getElementById('g').value;
