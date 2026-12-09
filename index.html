@@ -6,7 +6,7 @@
 <style>
 :root{--ink:#141a14;--pine:#1c2a1e;--cream:#f4eee1;--sand:#e7dcc3;--gold:#c8a24e;--gold2:#e8cf93;--mut:#5a6353}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
-img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
+img{display:block;width:100%;max-width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
 .serif{font-family:Fraunces,serif}.kick{letter-spacing:.34em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--gold)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1f7a3d;color:#fff;font-weight:700;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;font-size:15px;transition:.25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0004}.btn.gold{background:var(--gold);color:var(--ink)}.btn.ghost{background:transparent;border:1px solid #ffffff88;color:#fff}
@@ -70,7 +70,18 @@ footer .brand{color:#fff;margin-bottom:10px}
 .food{grid-template-columns:1fr 1fr}.step{grid-template-columns:90px 1fr 1fr;align-items:baseline}
 .info{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.gal .ph:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
 .sticky{display:none}section{padding:120px 34px}}
-@media(max-width:899px){.top{padding:16px 20px}.brand{font-size:19px}.hero-in{padding:130px 20px 0}.book{margin:40px -20px 0;padding:18px 20px}section{padding:72px 20px}.room .tx{padding:30px 24px}.stats .wrap{padding:28px 20px}}
+@media(max-width:899px){
+html,body{overflow-x:hidden;max-width:100%}
+.top{padding:14px 16px;gap:10px}.brand{font-size:17px;min-width:0}.brand small{letter-spacing:.24em}.top .btn{padding:10px 16px!important;font-size:13px;flex:none}
+.kick{letter-spacing:.24em}
+.hero-in{padding:120px 20px 0;min-width:0}.hero h1{font-size:clamp(44px,13vw,64px)}.hero .sub{font-size:16px}
+.book{margin:36px -20px 0;padding:18px 20px;min-width:0}.book>div{min-width:0}.book input,.book select{min-width:0;max-width:100%}
+section{padding:64px 20px;min-width:0}h2{font-size:clamp(34px,10vw,44px)}
+.welcome{gap:28px}.welcome .ph{aspect-ratio:4/3}.welcome .ph2{margin:14px 0 0;border:0;aspect-ratio:4/3;width:100%}
+.stats .wrap{padding:28px 20px}.room .tx{padding:30px 24px}.room .ph{min-height:240px}
+.dark .wrap{padding:0}.food{gap:28px}.menu div{flex-direction:column;gap:2px}.menu span{text-align:left}
+.cta .in{padding:88px 20px}footer{padding:44px 20px 104px}
+}
 </style></head><body>
 <header class="top"><a class="brand" href="#">Guesthouse Bashkimi<small>Dobërdol · Shqipëri</small></a>
 <nav class="nav"><a href="#dhomat">Dhomat</a><a href="#ushqimi">Ushqimi</a><a href="#shtegu">Shtegu</a><a href="#kontakt">Kontakt</a></nav>
